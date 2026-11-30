@@ -10,10 +10,6 @@ I enjoy exploring new technologies and building projects.
 - Tools and platforms: Git, Docker, Kubernetes, AWS, Firebase and Bootstrap Studio.
 - Databases: MongoDB, PostgreSQL and MySQL.
 
-## GitHub activity
-
-![Leon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=leonw1112&show_icons=true&theme=radical)
-
 ## Contact
 
 I'm open to discussing projects, collaborations and opportunities.
