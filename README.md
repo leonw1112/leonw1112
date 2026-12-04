@@ -15,5 +15,5 @@ I enjoy exploring new technologies and building projects.
 I'm open to discussing projects, collaborations and opportunities.
 
 - [LinkedIn](https://www.linkedin.com/in/leon-wieser-96b6242a8/)
-- [Email](mailto:leon.tobias.wieser@gmail.com)
+- [Email](mailto:contact@leonwieser.at)
 - [Website](https://leonwieser.at/)
